@@ -2,3 +2,4 @@
 * [Hash Tables](hash-table)
 * [Linked list](linked-list)
 * [Doubly linked list](doubly-linked-list)
+* [Stack](stack)
