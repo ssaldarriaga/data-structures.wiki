@@ -3,3 +3,4 @@
 * [Linked list](linked-list)
 * [Doubly linked list](doubly-linked-list)
 * [Stack](stack)
+* [Queues](queues)
