@@ -51,7 +51,7 @@ Es una ábol binario (balanceado o no balanceado) donde los numeros que van en a
  |        |       |         | 
  |        |       |         |
  v        v       v         v
-[9]      [10]   [104]     [144]
+[9]      [34]   [104]     [144]
 ```
 
 Los métodos que se utilizan para manipular un árbol binario son:
