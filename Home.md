@@ -4,3 +4,4 @@
 * [Doubly linked list](doubly-linked-list)
 * [Queues](queues)
 * [Trees](trees)
+* [Graphs][graphs]
